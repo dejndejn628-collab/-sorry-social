@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Sorry",
+    "slug": "sorry-social",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.sorry.social",
+      "versionCode": 1,
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Sorry potřebuje kameru pro focení."
+        }
+      ]
+    ],
+    "extra": {
+      "description": "Sorry – sociální aplikace"
+    }
+  }
+}
